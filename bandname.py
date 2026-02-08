@@ -1,0 +1,5 @@
+print("Hey There!!\n")
+print("WELCOME to the Band Name generator;\n")
+a=input("Your Native city is: \n")
+b=input("Name of your pet: \n")
+print("And your Brand Name goes : " + a + b + "!!")

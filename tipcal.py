@@ -1,0 +1,12 @@
+print("TIP CALCULATOR")
+ttl_afn = float(input("What was the total bill? $"))
+tip = int(input("What percentage tip would you like to give? 10, 12, or 15? "))
+split = int(input("How many people to split the bill? "))
+# ans=(ttl_afn/split)+(tip/100)
+ans = (ttl_afn/split)*(1+(tip/100))
+# tip_n=ttl_afn*(tip/100)
+# bill=(ttl_afn+tip_n)
+# ans=bill/split
+# print(f"Each person should pay: ${round(ans, 2)}")
+ans = "{:.2f}".format(ans)
+print(f"Each person should pay: ${ans}")
