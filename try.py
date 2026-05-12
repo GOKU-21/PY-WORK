@@ -305,3 +305,15 @@
 
 # mutate([1,2,3,4,5])    
 
+# king= "gulli"
+# # print(f"{king} and 'dhjbfu' ")
+# ____________________________________________________________________________________________________________
+
+
+# class Student:
+#     name = "gokul"
+
+# s1=Student()
+# print(s1.name)    
+# s2=Student()
+# print(s1.name)    
